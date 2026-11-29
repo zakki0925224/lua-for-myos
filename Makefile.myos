@@ -6,7 +6,7 @@ LD=ld.lld
 
 CFLAGS = -I. -I$(LIBCDIR) \
 		-O2 -Wall -g -m64 -nostdlib -fno-builtin -fno-stack-protector \
-		-mcmodel=large -std=c11 \
+		-mcmodel=large -mstackrealign -std=c11 \
 		-DARCH_MYOS
 
 LDFLAGS = -z norelro --static --image-base=0xffff800000000000
