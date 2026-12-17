@@ -723,7 +723,9 @@
 #undef LUA_INTEGER
 #undef LUA_UNSIGNED
 #undef LUA_NUMBER_FMT
+#undef LUA_NUMBER_FMT_N
 #undef LUA_NUMBER_SCAN
+#undef LUAI_UACNUMBER
 #undef lua_str2number
 #undef lua_number2str
 #undef l_mathop
@@ -736,6 +738,8 @@
 
 /* Strings */
 #define LUA_NUMBER_FMT "%ld"
+#define LUA_NUMBER_FMT_N "%ld"
+#define LUAI_UACNUMBER long
 #define LUA_NUMBER_SCAN "%ld"
 
 /* Conversions (Force integer parsing) */
